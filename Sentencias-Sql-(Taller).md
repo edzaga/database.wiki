@@ -6,4 +6,3 @@
 1.1.2 Base de datos para MySQL
 1.1.3 Consultas sobre una tabla
 
-1 Ejercicios. Realización de consultas SQL
