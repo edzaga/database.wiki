@@ -1,1 +1,5 @@
-Welcome to the database wiki!
+## Edwar Zapata
+
+### Sentencias Sql (Taller)
+
+
